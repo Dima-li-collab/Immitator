@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="680.0" prefWidth="980.0" xmlns="http://javafx.com" xmlns:fx="http://javafx.com" fx:controller="com.student.MainFrame">
+    <children>
+        <Pane layoutX="14.0" layoutY="14.0" prefHeight="60.0" prefWidth="950.0" style="-fx-border-color: black;">
+            <children>
+                <Button layoutX="14.0" layoutY="17.0" mnemonicParsing="false" onAction="#addCommand" text="Добавить инструкцию" />
+                <Button layoutX="180.0" layoutY="17.0" mnemonicParsing="false" onAction="#resetProgram" text="Сбросить выполнение" />
+                <Button layoutX="350.0" layoutY="17.0" mnemonicParsing="false" onAction="#stepProgram" text="Выполнить очередной шаг" />
+                <Button layoutX="550.0" layoutY="17.0" mnemonicParsing="false" onAction="#saveProgram" text="Сохранить в БД" />
+                <Button layoutX="700.0" layoutY="17.0" mnemonicParsing="false" onAction="#loadProgram" text="Загрузить из БД" />
+            </children>
+        </Pane>
+        <ScrollPane layoutX="14.0" layoutY="85.0" prefHeight="580.0" prefWidth="420.0">
+            <content>
+                <GridPane fx:id="allCommands" prefWidth="400.0">
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints minHeight="10.0" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                </GridPane>
+            </content>
+        </ScrollPane>
+        <Pane layoutX="450.0" layoutY="85.0" prefHeight="70.0" prefWidth="514.0" style="-fx-border-color: black;">
+            <children>
+                <Label fx:id="regA" layoutX="25.0" layoutY="25.0" text="A: 0" />
+                <Label fx:id="regB" layoutX="145.0" layoutY="25.0" text="B: 0" />
+                <Label fx:id="regC" layoutX="265.0" layoutY="25.0" text="C: 0" />
+                <Label fx:id="regD" layoutX="385.0" layoutY="25.0" text="D: 0" />
+            </children>
+        </Pane>
+        <ScrollPane layoutX="450.0" layoutY="165.0" prefHeight="155.0" prefWidth="514.0">
+            <content>
+                <TextArea fx:id="memoryArea" editable="false" prefHeight="150.0" prefWidth="500.0" />
+            </content>
+        </ScrollPane>
+        <Pane layoutX="450.0" layoutY="330.0" prefHeight="335.0" prefWidth="514.0" style="-fx-border-color: black;">
+            <children>
+                <Label fx:id="q1Popular" layoutX="15.0" layoutY="15.0" prefWidth="485.0" wrapText="true" text="Самая частая: -" />
+                <Label fx:id="q2MemoryRange" layoutX="15.0" layoutY="55.0" prefWidth="485.0" wrapText="true" text="Диапазон памяти: -" />
+                <Label fx:id="q3FreqList" layoutX="15.0" layoutY="100.0" prefWidth="485.0" wrapText="true" text="По частоте: -" />
+                <Label fx:id="q4Grouped" layoutX="15.0" layoutY="155.0" prefWidth="485.0" wrapText="true" text="Группировка: -" />
+                <Label fx:id="q5RegA" layoutX="15.0" layoutY="210.0" prefWidth="485.0" wrapText="true" text="С регистром A: -" />
+                <Label fx:id="printOutput" layoutX="15.0" layoutY="295.0" prefWidth="485.0" style="-fx-front-weight: bold; -fx-text-fill: darkblue;" text="вывод print: " />
+            </children>
+        </Pane>
+    </children>
+</AnchorPane>

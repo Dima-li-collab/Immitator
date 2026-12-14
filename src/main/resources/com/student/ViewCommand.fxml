@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane fx:id="kartochka_commandi" prefHeight="45.0" prefWidth="395.0"
+            style="-fx-border-color: black; -fx-border-width: 1;"
+            xmlns="http://javafx.com"
+            xmlns:fx="http://javafx.com"
+            fx:controller="com.student.CommandController">
+    <children>
+        <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#removeCommand" text="X" />
+        <Button layoutX="45.0" layoutY="10.0" mnemonicParsing="false" onAction="#moveUp" text="&lt;" />
+        <Button layoutX="80.0" layoutY="10.0" mnemonicParsing="false" onAction="#moveDown" text="&gt;" />
+        <Label fx:id="text_commandi" layoutX="125.0" layoutY="14.0" prefWidth="250.0" text="Команда" />
+    </children>
+</AnchorPane>
